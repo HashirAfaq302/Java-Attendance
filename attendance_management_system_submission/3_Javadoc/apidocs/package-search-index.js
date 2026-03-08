@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.attendance"},{"l":"com.attendance.api"},{"l":"com.attendance.database"},{"l":"com.attendance.model"},{"l":"com.attendance.repository"},{"l":"com.attendance.service"}];updateSearchResults();

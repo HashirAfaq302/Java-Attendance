@@ -1,0 +1,6 @@
+com.attendance
+com.attendance.api
+com.attendance.database
+com.attendance.model
+com.attendance.repository
+com.attendance.service
